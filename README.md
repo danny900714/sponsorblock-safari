@@ -7,6 +7,7 @@
 
 <h1 align="center">SponsorBlock Safari</h1>
 
+[![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/danny900714/sponsorblock-safari/total)](https://github.com/danny900714/sponsorblock-safari/releases/latest)
 [![License: GPL-v3](https://img.shields.io/badge/license-GPL_v3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0.en.html)
 [![GitHub Release](https://img.shields.io/github/v/release/danny900714/sponsorblock-safari)](https://github.com/danny900714/sponsorblock-safari/releases/latest)
 
